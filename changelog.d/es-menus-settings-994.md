@@ -5,5 +5,5 @@
 ## Status
 - #994 (part of #382): corrections to the Spanish menu and Settings
   texts, and to the messages they show, in `locales/es-ES/main.ftl`;
-  66 messages changed. The other messages are still an unreviewed
+  82 messages changed. The other messages are still an unreviewed
   machine translation.
