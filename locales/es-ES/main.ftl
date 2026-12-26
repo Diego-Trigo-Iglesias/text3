@@ -45,8 +45,8 @@ dialog-unsaved-body = Si no guarda los cambios, se perderán.
 dialog-conflict-title = { $name } ha cambiado en el disco
 dialog-conflict-body = Otro programa ha modificado este archivo después de abrirlo. Si lo sobrescribe, se reemplazarán esos cambios.
 dialog-readonly-title = { $name } es de solo lectura
-dialog-readonly-body = Guarde una copia con otro nombre.
-error-open-encoding = { $name } no es texto UTF-8 ni UTF-16. No se ha abierto, por lo que su contenido no ha cambiado. Use Archivo > Volver a abrir con codificación para elegir su codificación.
+dialog-readonly-body = Guarda una copia con otro nombre.
+error-open-encoding = { $name } no es texto UTF-8 ni UTF-16. No se ha abierto, por lo que su contenido no ha cambiado. Usa Archivo > Volver a abrir con codificación para elegir su codificación.
 error-save = No se ha podido guardar { $name }: { $reason }
 menu-window = Ventana
 edit-cut = Cortar
@@ -63,10 +63,10 @@ status-recovery-failed = No se ha podido guardar una copia de recuperación: { $
 status-hot-exit-failed = No se han podido conservar los cambios sin guardar para el siguiente inicio ({ $reason }); se preguntará por ellos.
 status-hot-exit-too-large = { $name } es demasiado grande para conservarlo hasta el siguiente inicio; se preguntará por él.
 end-session-saving = Conservando los cambios sin guardar para el próximo inicio
-quit-waiting-unsaved = Text³ se cerrará cuando sus cambios sin guardar se hayan conservado para el próximo inicio.
-quit-waiting-history = Text³ se cerrará cuando { $name } esté en el historial local. Vuelva a salir para cerrar ahora.
-quit-waiting-history-clear = Text³ se cerrará cuando se haya borrado el historial local. Vuelva a salir para cerrar ahora.
-status-restored-changed = { $name } ha cambiado en el disco después de conservar sus cambios sin guardar. Su texto está en la pestaña; el archivo no se ha tocado.
+quit-waiting-unsaved = Text³ se cerrará cuando tus cambios sin guardar se hayan conservado para el próximo inicio.
+quit-waiting-history = Text³ se cerrará cuando { $name } esté en el historial local. Vuelve a salir para cerrar ahora.
+quit-waiting-history-clear = Text³ se cerrará cuando se haya borrado el historial local. Vuelve a salir para cerrar ahora.
+status-restored-changed = { $name } ha cambiado en el disco después de conservar tus cambios sin guardar. Tu texto está en la pestaña; el archivo no se ha tocado.
 status-restored-missing = { $name } ya no está en el disco. Su texto sin guardar se conserva en la pestaña; al guardar se vuelve a crear el archivo.
 edit-duplicate-line = Duplicar línea
 edit-delete-line = Eliminar línea
@@ -146,7 +146,7 @@ settings-language-system = Según el sistema
 settings-language-note = Los cambios de idioma se aplican al reiniciar Text³.
 settings-save-failed = No se han podido guardar los ajustes: { $reason }
 view-command-palette = Paleta de comandos…
-palette-placeholder = Escriba un comando
+palette-placeholder = Escribe un comando
 view-markdown-source = Código Markdown
 view-markdown-split = Código y vista previa de Markdown
 view-markdown-preview = Vista previa de Markdown
@@ -193,8 +193,8 @@ tools-base64-not-text = El Base64 decodificado no es texto UTF-8 válido
 tools-url-error = Codificación porcentual no válida en la posición { $position }
 tools-timestamp-error = No es una marca de tiempo Unix ni una fecha ISO 8601
 tools-convert-partial = { $count ->
-    [one] No se pudo convertir 1 selección; no se cambió nada
-   *[other] No se pudieron convertir { $count } selecciones; no se cambió nada
+    [one] No se ha podido convertir 1 selección; no se ha cambiado nada
+   *[other] No se han podido convertir { $count } selecciones; no se ha cambiado nada
 }
 tools-too-large = La selección es demasiado grande para convertir (límite 10 MB)
 tools-timestamp-done = Convertido con { $zone }
@@ -231,7 +231,7 @@ json-reason-empty-document = documento vacío
 json-reason-unexpected-end-of-input = fin de entrada inesperado
 json-reason-too-deeply-nested-to-format = anidamiento demasiado profundo para formatear
 tools-compare = Comparar con otra pestaña…
-compare-need-two = Abra otra pestaña para comparar.
+compare-need-two = Abre otra pestaña para comparar.
 compare-pick-placeholder = Comparar { $name } con
 compare-count = { $count ->
     [0] Sin diferencias
@@ -240,7 +240,7 @@ compare-count = { $count ->
     }
 compare-to-left = Copiar este cambio a la izquierda
 compare-to-right = Copiar este cambio a la derecha
-compare-stale = Un documento ha cambiado durante la comparación. Se ha actualizado la comparación; inténtelo de nuevo.
+compare-stale = Un documento ha cambiado durante la comparación. Se ha actualizado la comparación; inténtalo de nuevo.
 view-structured = Vista estructurada (CSV, JSON, XML, YAML)
 csv-delimiter = Delimitador
 csv-delimiter-comma = Coma
@@ -313,8 +313,8 @@ file-save-encoding = Guardar con codificación…
 encoding-reopen-title = Volver a abrir con codificación
 encoding-save-title = Guardar con codificación
 encoding-not-exact = Esta codificación no puede abrir el archivo sin modificarlo: { $reason }
-encoding-unencodable = «{ $character }» no se puede guardar como { $encoding }. Elija otra codificación o modifique el texto; no se ha escrito nada.
-encoding-save-first = Guarde o deshaga los cambios antes de volver a abrir con otra codificación.
+encoding-unencodable = «{ $character }» no se puede guardar como { $encoding }. Elige otra codificación o modifica el texto; no se ha escrito nada.
+encoding-save-first = Guarda o deshaz los cambios antes de volver a abrir con otra codificación.
 image-remote = Las imágenes remotas no se cargan.
 image-blocked = Solo se muestran las imágenes de la carpeta de este documento.
 image-unsupported = Formato de imagen no compatible.
@@ -356,10 +356,10 @@ update-available-body = Abre la página de descarga para obtenerla. Text³ no de
 update-open-page = Abrir página de descarga
 update-later = Más tarde
 settings-check-updates = Buscar actualizaciones
-settings-check-updates-detail = Consulta en github.com una vez al día cuál es la compilación más reciente de este canal. No se envía nada más.
+settings-check-updates-detail = Consulta github.com una vez al día para saber cuál es la compilación más reciente de este canal. No se envía nada más.
 first-run-check-updates = Buscar actualizaciones una vez al día
-first-run-check-updates-detail = Consulta a github.com la última versión publicada. No se envía nada más. Puedes cambiarlo más tarde en Ajustes › General.
-first-run-check-updates-nightly-detail = Busca compilaciones nocturnas, que se crean con cada cambio y no se prueban como las versiones. Consulta a github.com una vez al día. No se envía nada más. Puedes cambiarlo más tarde en Ajustes › General.
+first-run-check-updates-detail = Consulta github.com para saber cuál es la última versión publicada. No se envía nada más. Puedes cambiarlo más tarde en Ajustes › General.
+first-run-check-updates-nightly-detail = Busca compilaciones nocturnas, que se crean con cada cambio y no se prueban igual que las versiones estables. Consulta github.com una vez al día. No se envía nada más. Puedes cambiarlo más tarde en Ajustes › General.
 settings-updates-off = Desactivado
 settings-updates-stable = Versiones estables
 settings-updates-nightly = Compilaciones nocturnas
@@ -427,7 +427,7 @@ spell-search-paused-no-shortcut = Todavía buscando errores ortográficos. Elige
 spell-misspelled = Mal escrito: { $word }. Sugerencias: { $suggestions }.
 spell-misspelled-no-suggestions = Mal escrito: { $word }. Sin sugerencias.
 spell-needs-dictionary = La revisión ortográfica necesita un diccionario Hunspell. Instala uno para tu idioma (por ejemplo hunspell-es).
-spell-needs-windows-language = La revisión ortográfica necesita un idioma de Windows con ortografía. Añada uno en Configuración › Hora e idioma › Idioma y región.
+spell-needs-windows-language = La revisión ortográfica necesita un idioma de Windows con ortografía. Añade uno en Configuración › Hora e idioma › Idioma y región.
 spell-unavailable = La revisión ortográfica aún no está disponible en este sistema.
 settings-spelling-language = Idioma del corrector ortográfico
 settings-spelling-match = Igual que la interfaz
@@ -478,9 +478,9 @@ compare-saved-label = { $name } (en disco)
 compare-clipboard-label = Portapapeles
 compare-saved-failed = No se ha podido leer el archivo guardado: { $reason }
 compare-clipboard-empty = El portapapeles no contiene texto para comparar.
-error-save-disk-full = No se ha guardado { $name }: el disco está lleno. El archivo del disco no ha cambiado y su texto sigue aquí. Libere espacio o use Guardar como para guardarlo en otro lugar.
-error-save-permission = No se ha guardado { $name }: no tiene permiso para escribir en esa ubicación. El archivo del disco no ha cambiado. Use Guardar como para guardarlo en otro lugar.
-error-save-read-only-volume = No se ha guardado { $name }: el disco es de solo lectura. El archivo del disco no ha cambiado. Use Guardar como para guardarlo en otro lugar.
+error-save-disk-full = No se ha guardado { $name }: el disco está lleno. El archivo del disco no ha cambiado y tu texto sigue aquí. Libera espacio o usa Guardar como para guardarlo en otro lugar.
+error-save-permission = No se ha guardado { $name }: no tienes permiso para escribir en esa ubicación. El archivo del disco no ha cambiado. Usa Guardar como para guardarlo en otro lugar.
+error-save-read-only-volume = No se ha guardado { $name }: el disco es de solo lectura. El archivo del disco no ha cambiado. Usa Guardar como para guardarlo en otro lugar.
 replace-preview-title = { $count ->
     [one] ¿Reemplazar 1 coincidencia?
    *[other] ¿Reemplazar { $count } coincidencias?
@@ -490,9 +490,9 @@ replace-preview-confirm = { $count ->
    *[other] Reemplazar { $count }
     }
 replace-preview-more = Solo se muestran las primeras 200 líneas modificadas.
-replace-preview-stale = El documento ha cambiado; no se ha reemplazado nada. Vuelva a ejecutar Reemplazar todo.
+replace-preview-stale = El documento ha cambiado; no se ha reemplazado nada. Vuelve a ejecutar Reemplazar todo.
 encoding-detected = Abierto como { $encoding } (detectado a partir del contenido del archivo).
-encoding-suggested = Sugerida a partir del contenido del archivo: { $encoding }. Revise la vista previa antes de abrir.
+encoding-suggested = Sugerida a partir del contenido del archivo: { $encoding }. Revisa la vista previa antes de abrir.
 app-about = Acerca de Text³
 menu-help = Ayuda
 about-version = Versión { $version }
@@ -591,7 +591,7 @@ cli-help =
       text3 --diff IZQUIERDA DERECHA     comparar dos archivos en paralelo
       text3 --version                    mostrar la versión
       text3 --help                       mostrar esta ayuda
-    Use -- antes de los nombres de archivo que empiecen por un guion.
+    Usa -- antes de los nombres de archivo que empiecen por un guion.
 cli-unknown-option = Opción desconocida { $option }.
 cli-diff-needs-two = --diff necesita dos archivos: text3 --diff IZQUIERDA DERECHA
 window-move-tab-left = Mover pestaña a la izquierda
@@ -633,7 +633,7 @@ replace-files-title = ¿Reemplazar { $count ->
     [one] 1 archivo
    *[other] { $files } archivos
     }?
-replace-files-body = Los archivos abiertos en una pestaña se cambian allí y el cambio se puede deshacer; guárdelos usted. Los demás archivos se guardan ahora y su contenido anterior se conserva en el historial local si está activado. Si un archivo ha cambiado en el disco mientras tanto, se omite.
+replace-files-body = Los archivos abiertos en una pestaña se cambian allí y el cambio se puede deshacer; guárdalos tú. Los demás archivos se guardan ahora y su contenido anterior se conserva en el historial local si está activado. Si un archivo ha cambiado en el disco mientras tanto, se omite.
 replace-files-confirm = { $files ->
     [one] Reemplazar en { $files } archivo
    *[other] Reemplazar en { $files } archivos
@@ -686,7 +686,7 @@ default-apps-close = Cerrar
 window-close = Cerrar
 default-apps-done = Text³ abre ahora los tipos de archivo elegidos.
 default-apps-settings-opened = La Configuración de Windows está abierta: elige Text³ para los tipos de archivo que debe abrir.
-default-apps-failed = No se pudieron cambiar las aplicaciones predeterminadas: { $reason }
+default-apps-failed = No se han podido cambiar las aplicaciones predeterminadas: { $reason }
 settings-default-apps = Aplicaciones predeterminadas
 settings-default-apps-button = Elegir tipos de archivo…
 settings-tab-general = General
@@ -717,7 +717,7 @@ macro-deleted = Macro eliminada: { $name }
 macro-name-invalid = Escribe un nombre de 1 a { $max } caracteres en una sola línea.
 macro-save-too-large = Esta macro es demasiado larga para guardarla.
 macro-save-full = Se pueden guardar como máximo { $max } macros. Elimina una primero.
-macro-save-failed = No se pudieron guardar las macros: { $error }
+macro-save-failed = No se han podido guardar las macros: { $error }
 macro-saved-hint = Escribe para filtrar las macros guardadas
 macro-saved-none = Aún no hay macros guardadas.
 settings-shortcut-import-npp = Importar de Notepad++…
@@ -779,7 +779,7 @@ a11y-shortcut-change = Cambiar el atajo de { $command }
 a11y-shortcut-change-current = Cambiar el atajo de { $command }, ahora { $keys }
 a11y-shortcut-reset = Restablecer el atajo de { $command }
 status-line-ending-choose = Cambiar los finales de línea de este archivo
-status-encoding-choose = Reabrir o guardar con otra codificación
+status-encoding-choose = Volver a abrir o guardar con otra codificación
 status-indent-choose = Cambiar la sangría de este archivo
 status-position-choose = Ir a la línea
 a11y-settings-sections = Secciones de ajustes
@@ -821,13 +821,13 @@ sidebar-more = { $count ->
     [one] … y 1 más
    *[other] … y { $count } más
     }
-sidebar-failed = No se pudo leer esta carpeta: { $reason }
+sidebar-failed = No se ha podido leer esta carpeta: { $reason }
 sidebar-open = Abrir
 sidebar-open-other-pane = Abrir en el otro panel
 goto-anything-no-folder = Guarda el archivo o abre una carpeta para listar sus archivos.
 
 language-open-folder = Abrir carpeta de definiciones de lenguaje
-language-folder-failed = No se pudo abrir la carpeta de definiciones de lenguaje: { $reason }
+language-folder-failed = No se ha podido abrir la carpeta de definiciones de lenguaje: { $reason }
 language-loaded = Lenguaje «{ $name }» cargado.
 language-error-line = { $file }, línea { $line }: { $reason }
 language-error-format = se esperaba clave = valor
@@ -836,7 +836,7 @@ language-error-value = «{ $key }» tiene un valor no permitido
 language-error-limit = «{ $key }» tiene más de { $max } entradas
 language-error-name = { $file }: falta el nombre o ya lo usa otro lenguaje
 language-error-size = { $file } ocupa más de { $max } KB
-language-error-read = No se pudo leer { $file }: { $reason }
+language-error-read = No se ha podido leer { $file }: { $reason }
 language-error-encoding = { $file } no es texto UTF-8
 language-error-too-many = { $file } no se leyó: solo se leen los primeros { $max } archivos de lenguaje
 language-error-skipped = { $error }. Este archivo no se cargó; los demás lenguajes siguen funcionando. Corrígelo y guarda de nuevo.
@@ -850,7 +850,7 @@ theme-error-style = «{ $key }» solo admite bold, italic o underline después d
 theme-error-name = { $file }: falta el nombre
 theme-error-size = { $file } ocupa más de { $max } KB
 theme-error-encoding = { $file } no es texto UTF-8
-theme-error-read = No se pudo leer { $file }: { $reason }
+theme-error-read = No se ha podido leer { $file }: { $reason }
 theme-error-too-many = { $file } no se leyó: solo se leen los primeros { $max } archivos de tema
 theme-error-kept = { $error }. El tema conserva su aspecto actual; corrige el archivo y guarda de nuevo.
 theme-file-missing = Falta el archivo del tema o está vacío. El tema conserva su aspecto actual; restaura el archivo y guárdalo.
@@ -870,16 +870,16 @@ print-markdown-preview = Vista previa
 print-page-of = Página { $page } de { $pages }
 print-preparing = Preparando { $name } para imprimir
 print-failed = { $name } no se imprimió. Tu texto no ha cambiado.
-print-quit-waiting = Text³ se cerrará cuando { $name } se haya enviado a la impresora. Vuelva a salir para cerrar ahora.
-print-quit-waiting-export = Text³ se cerrará cuando se haya guardado { $pdf }. Vuelva a salir para cerrar ahora sin él.
+print-quit-waiting = Text³ se cerrará cuando { $name } se haya enviado a la impresora. Vuelve a salir para cerrar ahora.
+print-quit-waiting-export = Text³ se cerrará cuando se haya guardado { $pdf }. Vuelve a salir para cerrar ahora sin él.
 pdf-export-title = Exportar como PDF
 pdf-export-button = Exportar
 pdf-export-selection = Solo la selección
-pdf-exporting = Exportando { $pdf }. Pulse Esc para detener.
+pdf-exporting = Exportando { $pdf }. Pulsa Esc para detener.
 pdf-exported = Se ha exportado { $pdf }
-pdf-export-failed = { $pdf } no se ha guardado: { $reason }. El texto no ha cambiado. Elija otro lugar e inténtelo de nuevo.
+pdf-export-failed = { $pdf } no se ha guardado: { $reason }. El texto no ha cambiado. Elige otro lugar e inténtalo de nuevo.
 pdf-export-tab-closed = { $pdf } no se exportó: se cerró su pestaña.
-pdf-reason-denied = no puede guardar en esa carpeta
+pdf-reason-denied = no puedes guardar en esa carpeta
 pdf-reason-full = el disco está lleno
 pdf-reason-no-printer = la impresora «Microsoft Print to PDF» está desactivada en Características de Windows o no está instalada
 pdf-reason-printer = la impresora «Microsoft Print to PDF» informó de un problema con el trabajo
@@ -904,7 +904,7 @@ settings-toolbar-add-separator = Añadir separador
 settings-toolbar-reset = Restablecer valores predeterminados
 settings-toolbar-hint = Los comandos se añaden después del elemento seleccionado. Arrastra los elementos para reordenarlos.
 settings-toolbar-separator = Separador
-settings-toolbar-empty = La barra de herramientas no tiene elementos. Añade un comando o restablece los predeterminados.
+settings-toolbar-empty = La barra de herramientas no tiene elementos. Añade un comando o restablece los valores predeterminados.
 settings-toolbar-moved = { $command }, posición { $position } de { $count }
 toolbar-customize = Personalizar barra de herramientas…
 toolbar-hide = Ocultar barra de herramientas
@@ -944,7 +944,7 @@ change-deleted-end = Cambio { $index } de { $total }, eliminado al final
 change-none = No hay cambios desde la última confirmación.
 change-not-committed = Este archivo no tiene una versión confirmada.
 change-too-large = Archivo demasiado grande para las marcas de cambios.
-compare-committed-unavailable = No se pudo iniciar la lectura de la versión confirmada.
+compare-committed-unavailable = No se ha podido iniciar la lectura de la versión confirmada.
 change-tip-added = Línea añadida
 change-tip-changed = Línea modificada
 change-tip-deleted = Líneas eliminadas arriba
@@ -952,7 +952,7 @@ settings-icons = Iconos
 settings-icons-default = Text³ (predeterminado)
 icon-pack-error-size = El paquete de iconos «{ $name }» supera { $max } KB; se usan los iconos integrados
 icon-pack-error-encoding = El paquete de iconos «{ $name }» no es texto UTF-8; se usan los iconos integrados
-icon-pack-error-read = No se pudo leer el paquete de iconos «{ $name }»: { $reason }
+icon-pack-error-read = No se ha podido leer el paquete de iconos «{ $name }»: { $reason }
 icon-pack-skipped = Paquete de iconos «{ $name }»: { $count } sin usar, se dibujan los iconos integrados. Primer problema en la línea { $line }: { $reason }
 icon-pack-why-syntax = no entendido
 icon-pack-why-range = un número está fuera de -2 a 18 (radio del círculo 0,1 a 10)
